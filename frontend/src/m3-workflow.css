@@ -1789,10 +1789,10 @@
     justify-content: center;
   }
 
-  /* Completed Screen on Phones */
+  /* Completed screen on phones */
   .m3-complete-wrap {
-    padding: 14px 12px 0;
-    min-height: calc(100dvh - 76px);
+    padding: 0;
+    min-height: calc(100dvh - 96px);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -1877,7 +1877,7 @@
     background-color: var(--md-sys-color-surface-container);
     border-top: 1px solid var(--md-sys-color-outline-variant);
     padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-    margin: auto -12px 0;
+    margin: auto -16px -24px;
     flex-direction: row-reverse;
     align-items: center;
     gap: 12px;
@@ -1936,8 +1936,10 @@
   flex-wrap: wrap;
 }
 
-.m3-complete-chip .m3-chip-compact {
-  display: none;
+@media (min-width: 601px) {
+  .m3-complete-chip .m3-chip-compact {
+    display: none;
+  }
 }
 
 .m3-complete-action-btn {
