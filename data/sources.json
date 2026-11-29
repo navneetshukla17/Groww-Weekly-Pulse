@@ -1,0 +1,73 @@
+[
+  {
+    "id": "sebi_master_circular",
+    "title": "SEBI Master Circular for Mutual Funds (Exit Load, TER & Stamp Duty Rules)",
+    "url": "https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100491.html",
+    "publisher": "SEBI",
+    "topics": ["exit load", "expense ratio", "ter", "stamp duty", "charges", "fee", "redemption"],
+    "facts": [
+      "Exit load is a fee charged by an AMC when units are redeemed or switched out within a specified holding period.",
+      "Under SEBI rules, any exit load charged must be credited back to the mutual fund scheme, not retained as AMC profit.",
+      "Total Expense Ratio (TER) covers fund management, distribution, and operational expenses and is deducted daily from the scheme NAV.",
+      "Direct plans have a lower TER than Regular plans because no distributor commission is paid."
+    ]
+  },
+  {
+    "id": "axis_flexi_cap_sid",
+    "title": "Axis Mutual Fund — Scheme Information Document (Load Structure & Expenses)",
+    "url": "https://www.sebi.gov.in/sebi_data/mutualfundfile/dec-2024/1733484969230.pdf",
+    "publisher": "SEBI / Axis Mutual Fund",
+    "topics": ["exit load", "axis", "redemption", "sip", "units", "10%"],
+    "facts": [
+      "Equity schemes typically allow 10% of units to be redeemed without exit load within 12 months, and charge 1% exit load on remaining units redeemed within 12 months.",
+      "For SIP investments, each monthly SIP installment has its own 12-month holding period for exit load calculation (FIFO basis).",
+      "No exit load is charged on units held beyond the specified exit load period."
+    ]
+  },
+  {
+    "id": "axis_liquid_sid",
+    "title": "Axis Liquid Fund — Scheme Information Document (Graded Exit Load)",
+    "url": "https://www.sebi.gov.in/sebi_data/mutualfundfile/dec-2024/1733718732052.pdf",
+    "publisher": "SEBI / Axis Mutual Fund",
+    "topics": ["liquid fund", "graded exit load", "7 days", "exit load", "redemption"],
+    "facts": [
+      "Liquid funds follow a SEBI-mandated 7-day graded exit load starting at 0.0070% on Day 1 down to 0.0045% on Day 6.",
+      "Redemptions from Day 7 onwards carry 0% exit load in liquid funds."
+    ]
+  },
+  {
+    "id": "axis_ter_lookup",
+    "title": "Axis Mutual Fund — Official Total Expense Ratio (TER) Disclosure Portal",
+    "url": "https://www.axismf.com/servicecenter/navterandothers/totalexpenseratio",
+    "publisher": "Axis Mutual Fund",
+    "topics": ["expense ratio", "ter", "direct", "regular", "fee", "nav"],
+    "facts": [
+      "TER is disclosed daily/monthly on the AMC portal separately for Direct and Regular plans.",
+      "The published NAV of a mutual fund is already net of the daily TER deduction; it is not billed separately to your bank account."
+    ]
+  },
+  {
+    "id": "amfi_capital_gains",
+    "title": "AMFI Investor Education — Mutual Fund Statements & Tax/Charge Disclosures",
+    "url": "https://www.mutualfundssahihai.com/en/how-get-capital-gain-statement-mutual-funds",
+    "publisher": "AMFI (Mutual Funds Sahi Hai)",
+    "topics": ["stamp duty", "stt", "capital gains", "tax", "statement", "charges", "deduction"],
+    "facts": [
+      "A statutory stamp duty of 0.005% applies to all mutual fund unit purchases (including lump sum, SIPs, and switch-ins) effective July 1, 2020.",
+      "Securities Transaction Tax (STT) of 0.001% applies on redemption/switch-out of equity-oriented mutual fund units.",
+      "Detailed unit-level deductions (stamp duty, exit load, STT) appear in Consolidated Account Statements (CAS) and capital gains statements via CAMS/KFintech."
+    ]
+  },
+  {
+    "id": "groww_mf_charges",
+    "title": "Groww Pricing & Mutual Fund Charges Disclosure",
+    "url": "https://groww.in/pricing",
+    "publisher": "Groww",
+    "topics": ["groww", "zero commission", "amc", "dp charges", "demat", "exit load", "stamp duty", "platform fee"],
+    "facts": [
+      "Groww charges ₹0 account opening and ₹0 commission on Direct Mutual Fund investments.",
+      "Statutory charges (0.005% stamp duty on purchase, STT on equity redemption) and AMC-levied exit loads are passed through per SEBI/AMC rules, not kept by Groww.",
+      "Equity delivery/demat stocks on Groww carry separate DP/brokerage charges, whereas mutual fund investments in SoA (Statement of Account) mode do not incur demat AMC."
+    ]
+  }
+]

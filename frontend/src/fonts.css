@@ -1,0 +1,199 @@
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/952eb0a2be8d520835e342cbcb089f7938b1e55500a83538b350821c988e041e.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/5a632482aa31dbcf0b372ea520e4dd98099737b7ac3f83614a6057a0fe9b22fe.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/f834addb8454b4ee592d88f86a680177b0922169ff0d7ea32bf2af3b8fce3ac4.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/b954bf1bfb9be937d47df3bc2edb37bea327c623b18947677128a94b1b40f8f5.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/75f620020cdf988f1d79915a46395c26d332feba13ba38697dbeca8c8448982e.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/593fbbeb7f0acc938916f83155896cdf8360f7c20e55c540a92422fcea0babc8.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/2103918e6daef144d4e77adf6dd8e775b59a25db1b7a93a7433d86910e1c2ae7.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/2d2a56df68afed91a1b4ce57d2644aa3472c25061785b34a64e7757b0778423f.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/a919572766410aa298a6776e0b3fe4bcb60b076516ef9c1e57b37f870c4b589a.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/000d4e2b0d741bdfe0668bc1eb15238b46f8d549fe0ce5aac8170f7dbec50c8a.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/bd4d4790af0e61347adec29faabc55975ea36c123d516449ef5e3749c531bb61.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/e1bf075f5c03c42ab946b90dc94e0ede21f1fdd727759d0b81c9b202a888e3cf.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/c6ad452caa9fe6fa374c2510e0aa2a874efe776e3a3bf9dd601b0fab9d6c9fca.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/80edd995940b741f3dce27a6df87b668f13129e8c7fbdfc903b2d8c1019bcec8.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/f8b82a8a2b68d1c8857e4fa2fe36530013470693f17ae7afeff959d70caeb84c.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/604773fc33bb6951898a86c997f85dfc168b71468b8908c3b96919d573163873.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/2311ca31d5da37f8eb15da8d0b4fdd857030cc6e97abb7534d7f360b78817a53.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("https://media.brand.dev/fonts/8ffd73ba98b3f1afa649ce53102ad74e01fc5ccbf056fd3b70a519b19da1f3b4.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("https://fonts.gstatic.com/s/googlesans/v76/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrwEIKlirSjiEjo5.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("https://fonts.gstatic.com/s/googlesans/v76/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrw2IKlirSjiEjo5.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("https://fonts.gstatic.com/s/googlesans/v76/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrzaJ6lirSjiEjo5.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("https://fonts.gstatic.com/s/googlesans/v76/4Ua_rENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RFD48TE63OOYKtrzjJ6lirSjiEjo5.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans Text";
+  src: url("https://media.brand.dev/fonts/ca561a9c89b19f76dfbe02216c3f213149eb3e289106b6d0a2bbd8edf3f15b6c.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans Text";
+  src: url("https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmhjtjm4DZw.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Google Sans Text";
+  src: url("https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmhjtjm4DZw.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

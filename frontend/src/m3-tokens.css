@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Google Material Design 3 — Complete Light & Dark Color System
+   Source Palette (Groww Green):
+     Primary:   #176B45
+     Secondary: #52645A
+     Tertiary:  #7A5C83
+     Neutral:   #777873
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Primary */
+  --md-sys-color-primary: #176b45;
+  --md-sys-color-primary-hover: #125838;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #a3f4c6;
+  --md-sys-color-primary-container-hover: #90e8b6;
+  --md-sys-color-on-primary-container: #002110;
+  --md-sys-color-inverse-primary: #87d7aa;
+
+  /* Secondary */
+  --md-sys-color-secondary: #52645a;
+  --md-sys-color-secondary-hover: #43534a;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #d3e7dc;
+  --md-sys-color-secondary-container-hover: #c5ddd0;
+  --md-sys-color-on-secondary-container: #0f1f17;
+
+  /* Tertiary */
+  --md-sys-color-tertiary: #7a5c83;
+  --md-sys-color-tertiary-hover: #674c70;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #f7d8ff;
+  --md-sys-color-tertiary-container-hover: #eec5fa;
+  --md-sys-color-on-tertiary-container: #2a1133;
+
+  /* Error */
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  /* Semantic Status (Success / Warning / Info) */
+  --md-sys-color-success: #176b45;
+  --md-sys-color-success-container: #d1f4df;
+  --md-sys-color-on-success-container: #002110;
+  --md-sys-color-warning: #8c5a00;
+  --md-sys-color-warning-container: #ffdf9e;
+  --md-sys-color-on-warning-container: #2c1a00;
+  --md-sys-color-info: #52645a;
+  --md-sys-color-info-container: #d3e7dc;
+  --md-sys-color-on-info-container: #0f1f17;
+
+  /* Surface & Surface Containers (Neutral #777873 tonal palette) */
+  --md-sys-color-background: #f9faf4;
+  --md-sys-color-on-background: #1b1c18;
+  --md-sys-color-surface: #f9faf4;
+  --md-sys-color-on-surface: #1b1c18;
+  --md-sys-color-on-surface-variant: #414944;
+  --md-sys-color-surface-dim: #d9dad5;
+  --md-sys-color-surface-bright: #f9faf4;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f3f4ee;
+  --md-sys-color-surface-container: #edeee9;
+  --md-sys-color-surface-container-high: #e8e9e3;
+  --md-sys-color-surface-container-highest: #e2e3dd;
+  --md-sys-color-inverse-surface: #30312c;
+  --md-sys-color-inverse-on-surface: #f0f1ec;
+
+  /* Outline & Scrim */
+  --md-sys-color-outline: #717973;
+  --md-sys-color-outline-variant: #c0c9c2;
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.36);
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-active-ring: rgba(23, 107, 69, 0.18);
+
+  /* Typography, Shapes, Motion & Elevation */
+  --md-sys-font-display: "Google Sans", sans-serif;
+  --md-sys-font-body: "Google Sans Text", sans-serif;
+  --md-sys-shape-card: 28px;
+  --md-sys-shape-pill: 48px;
+  --md-sys-shape-full: 9999px;
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-medium: 320ms;
+  --md-sys-motion-duration-short: 180ms;
+  --md-sys-elevation-1: 0 1px 2px 0 rgba(0, 0, 0, 0.12), 0 2px 6px 1px rgba(0, 0, 0, 0.06);
+  --md-sys-elevation-2: 0 2px 6px 0 rgba(0, 0, 0, 0.14), 0 6px 16px 2px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Primary */
+  --md-sys-color-primary: #87d7aa;
+  --md-sys-color-primary-hover: #9bebbd;
+  --md-sys-color-on-primary: #003920;
+  --md-sys-color-primary-container: #005231;
+  --md-sys-color-primary-container-hover: #0a643d;
+  --md-sys-color-on-primary-container: #a3f4c6;
+  --md-sys-color-inverse-primary: #176b45;
+
+  /* Secondary */
+  --md-sys-color-secondary: #b7cbc0;
+  --md-sys-color-secondary-hover: #cadfd3;
+  --md-sys-color-on-secondary: #23342b;
+  --md-sys-color-secondary-container: #394b41;
+  --md-sys-color-secondary-container-hover: #465b50;
+  --md-sys-color-on-secondary-container: #d3e7dc;
+
+  /* Tertiary */
+  --md-sys-color-tertiary: #ddbbe6;
+  --md-sys-color-tertiary-hover: #f1cefb;
+  --md-sys-color-on-tertiary: #412649;
+  --md-sys-color-tertiary-container: #583c61;
+  --md-sys-color-tertiary-container-hover: #684972;
+  --md-sys-color-on-tertiary-container: #f7d8ff;
+
+  /* Error */
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  /* Semantic Status (Success / Warning / Info) */
+  --md-sys-color-success: #87d7aa;
+  --md-sys-color-success-container: #005231;
+  --md-sys-color-on-success-container: #a3f4c6;
+  --md-sys-color-warning: #f5be58;
+  --md-sys-color-warning-container: #5c3c00;
+  --md-sys-color-on-warning-container: #ffdf9e;
+  --md-sys-color-info: #b7cbc0;
+  --md-sys-color-info-container: #394b41;
+  --md-sys-color-on-info-container: #d3e7dc;
+
+  /* Surface & Surface Containers (Neutral #777873 dark tonal palette — no pure black) */
+  --md-sys-color-background: #13140f;
+  --md-sys-color-on-background: #e2e3dd;
+  --md-sys-color-surface: #13140f;
+  --md-sys-color-on-surface: #e2e3dd;
+  --md-sys-color-on-surface-variant: #c0c9c2;
+  --md-sys-color-surface-dim: #13140f;
+  --md-sys-color-surface-bright: #393a35;
+  --md-sys-color-surface-container-lowest: #0e0f08;
+  --md-sys-color-surface-container-low: #1b1c18;
+  --md-sys-color-surface-container: #1f201c;
+  --md-sys-color-surface-container-high: #292a26;
+  --md-sys-color-surface-container-highest: #343531;
+  --md-sys-color-inverse-surface: #e2e3dd;
+  --md-sys-color-inverse-on-surface: #30312c;
+
+  /* Outline & Scrim */
+  --md-sys-color-outline: #8b938d;
+  --md-sys-color-outline-variant: #414944;
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.6);
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-active-ring: rgba(135, 215, 170, 0.24);
+
+  --md-sys-elevation-1: 0 1px 3px 0 rgba(0, 0, 0, 0.45), 0 2px 6px 1px rgba(0, 0, 0, 0.3);
+  --md-sys-elevation-2: 0 4px 12px 0 rgba(0, 0, 0, 0.55), 0 8px 20px 4px rgba(0, 0, 0, 0.36);
+}
