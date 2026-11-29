@@ -10,3 +10,4 @@ frontend/node_modules/
 frontend/dist/
 outputs/email_drafts/*.eml
 outputs/email_drafts/*.md
+docs/
