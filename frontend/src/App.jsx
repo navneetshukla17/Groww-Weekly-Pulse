@@ -45,35 +45,17 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [progressModal, setProgressModal] = useState(null);
-  const [themeMode, setThemeMode] = useState(() => {
-    try {
-      const saved = localStorage.getItem("groww_pulse_theme");
-      return saved === "light" || saved === "dark" || saved === "system" ? saved : "system";
-    } catch {
-      return "system";
-    }
-  });
+  const [themeMode, setThemeMode] = useState("light");
   const abortRef = useRef(null);
 
   useEffect(() => {
-    const media = window.matchMedia?.("(prefers-color-scheme: dark)");
-    const applyTheme = () => {
-      const resolved =
-        themeMode === "system" ? (media?.matches ? "dark" : "light") : themeMode;
-      document.documentElement.setAttribute("data-theme", resolved);
-    };
-
-    applyTheme();
+    document.documentElement.setAttribute("data-theme", "light");
     try {
-      localStorage.setItem("groww_pulse_theme", themeMode);
+      localStorage.setItem("groww_pulse_theme", "light");
     } catch {
       // Ignore storage errors
     }
-
-    if (themeMode !== "system" || !media) return undefined;
-    media.addEventListener("change", applyTheme);
-    return () => media.removeEventListener("change", applyTheme);
-  }, [themeMode]);
+  }, []);
 
   function renderThemeSelector() {
     const options = [

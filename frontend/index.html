@@ -5,18 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Groww Weekly Pulse — Product & Support Workflow</title>
     <script>
-      (function () {
-        try {
-          var pref = localStorage.getItem("groww_pulse_theme") || "system";
-          var resolved =
-            pref === "system"
-              ? window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
-                ? "dark"
-                : "light"
-              : pref;
-          document.documentElement.setAttribute("data-theme", resolved);
-        } catch (e) {}
-      })();
+      document.documentElement.setAttribute("data-theme", "light");
     </script>
     <link
       rel="stylesheet"
