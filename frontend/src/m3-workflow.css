@@ -1533,6 +1533,22 @@
     gap: 10px;
   }
 
+  .m3-modal-preview .m3-card-head {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .m3-modal-preview .m3-card-head > div {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .m3-modal-preview .m3-card-head .m3-text-btn {
+    flex-shrink: 0;
+    margin-top: -4px;
+  }
+
   .m3-markdown,
   .m3-markdown-box,
   .m3-observation-box,
