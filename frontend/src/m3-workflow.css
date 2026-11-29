@@ -1791,8 +1791,17 @@
 
   /* Completed Screen on Phones */
   .m3-complete-wrap {
-    padding: 14px 12px 24px;
-    min-height: auto;
+    padding: 14px 12px 0;
+    min-height: calc(100dvh - 76px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .m3-complete-shell {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
   }
 
   .m3-complete-hero {
@@ -1806,14 +1815,41 @@
   }
 
   .m3-complete-outputs {
-    margin: -26px 6px 0;
+    margin: -26px 6px 16px;
     padding: 6px 14px;
     border-radius: 22px;
   }
 
   .m3-complete-row {
     flex-wrap: wrap;
+    align-items: flex-start;
     gap: 12px;
+  }
+
+  .m3-complete-row-head {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .m3-complete-row-title {
+    min-width: 0;
+  }
+
+  .m3-complete-chip {
+    flex-shrink: 0;
+    padding: 2px 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .m3-complete-chip .m3-chip-full {
+    display: none;
+  }
+
+  .m3-complete-chip .m3-chip-compact {
+    display: inline;
   }
 
   .m3-complete-row-actions {
@@ -1841,7 +1877,7 @@
     background-color: var(--md-sys-color-surface-container);
     border-top: 1px solid var(--md-sys-color-outline-variant);
     padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-    margin: 18px -12px -24px;
+    margin: auto -12px 0;
     flex-direction: row-reverse;
     align-items: center;
     gap: 12px;
@@ -1898,6 +1934,10 @@
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.m3-complete-chip .m3-chip-compact {
+  display: none;
 }
 
 .m3-complete-action-btn {

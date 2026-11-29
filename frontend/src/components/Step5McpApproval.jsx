@@ -221,8 +221,13 @@ export default function Step5McpApproval({
               <div className="m3-complete-row-text">
                 <div className="m3-complete-row-head">
                   <div className="m3-complete-row-title">Notes entry appended</div>
-                  <span className={`m3-chip ${notesLiveSynced ? "success" : "warning"}`}>
-                    {notesLiveSynced ? "Synced to Google Docs" : "Saved locally"}
+                  <span className={`m3-chip m3-complete-chip ${notesLiveSynced ? "success" : "warning"}`}>
+                    <span className="m3-chip-full">
+                      {notesLiveSynced ? "Synced to Google Docs" : "Saved locally"}
+                    </span>
+                    <span className="m3-chip-compact">
+                      {notesLiveSynced ? "✓ Docs" : "Local"}
+                    </span>
                   </span>
                 </div>
                 <div className="m3-complete-row-sub">
@@ -277,8 +282,13 @@ export default function Step5McpApproval({
               <div className="m3-complete-row-text">
                 <div className="m3-complete-row-head">
                   <div className="m3-complete-row-title">Email draft created</div>
-                  <span className={`m3-chip ${emailLiveSynced ? "success" : "warning"}`}>
-                    {emailLiveSynced ? "Synced to Gmail Drafts" : "Saved locally"}
+                  <span className={`m3-chip m3-complete-chip ${emailLiveSynced ? "success" : "warning"}`}>
+                    <span className="m3-chip-full">
+                      {emailLiveSynced ? "Synced to Gmail Drafts" : "Saved locally"}
+                    </span>
+                    <span className="m3-chip-compact">
+                      {emailLiveSynced ? "✓ Gmail" : "Local"}
+                    </span>
                   </span>
                 </div>
                 <div className="m3-complete-row-sub">
