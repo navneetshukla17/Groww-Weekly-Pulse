@@ -1347,11 +1347,23 @@
 
 @media (max-width: 640px) {
   .m3-intro-canvas {
-    padding: 20px 16px 40px;
+    min-height: auto;
+    justify-content: flex-start;
+    padding: 14px 16px 24px;
   }
 
   .m3-intro-container {
-    gap: 18px;
+    gap: 14px;
+  }
+
+  .m3-intro-header {
+    margin-bottom: 0;
+    gap: 6px;
+  }
+
+  .m3-fetch-title {
+    font-size: 26px;
+    line-height: 32px;
   }
 
   .m3-page-subtitle {
@@ -1380,7 +1392,14 @@
   }
 
   .m3-fetch-actions {
-    width: 100%;
+    position: sticky;
+    bottom: 0;
+    z-index: 20;
+    width: calc(100% + 32px);
+    background-color: var(--md-sys-color-surface-container);
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    margin: 14px -16px -24px;
   }
 
   .m3-fetch-actions .m3-btn,

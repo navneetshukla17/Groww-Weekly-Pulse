@@ -46,7 +46,21 @@ export default function App() {
   const [error, setError] = useState("");
   const [progressModal, setProgressModal] = useState(null);
   const [themeMode, setThemeMode] = useState("light");
+  const [isMobileRailCollapsed, setIsMobileRailCollapsed] = useState(false);
   const abortRef = useRef(null);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setIsMobileRailCollapsed(window.scrollY > 36);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [view, step]);
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", "light");
@@ -277,8 +291,12 @@ export default function App() {
   function renderLeftRail() {
     const allDone = mcpResult?.status === "executed" && view === "workflow";
     const activeStepMeta = STEPS[Math.max(0, Math.min(STEPS.length - 1, currentStepForRail - 1))];
+    const progressPct = allDone ? 100 : Math.round((currentStepForRail / STEPS.length) * 100);
     return (
-      <nav className="m3-left-rail" aria-label="Workflow steps">
+      <nav
+        className={`m3-left-rail ${isMobileRailCollapsed ? "is-collapsed" : ""}`}
+        aria-label="Workflow steps"
+      >
         <div className="m3-rail-track">
           {STEPS.map((s, idx) => {
             const isActive = !allDone && currentStepForRail === s.id;
@@ -340,10 +358,18 @@ export default function App() {
             );
           })}
         </div>
-        <div className="m3-mobile-step-caption" aria-live="polite">
-          {allDone
-            ? "All 4 steps completed"
-            : `Step ${activeStepMeta.id} of ${STEPS.length} · ${activeStepMeta.label}`}
+        <div className="m3-mobile-progress-row">
+          <div className="m3-mobile-step-caption" aria-live="polite">
+            {allDone
+              ? "All 4 steps completed"
+              : `Step ${activeStepMeta.id} of ${STEPS.length} · ${activeStepMeta.label}`}
+          </div>
+          <span className="m3-mobile-progress-pct" aria-hidden="true">
+            {progressPct}%
+          </span>
+        </div>
+        <div className="m3-mobile-progress-rail" aria-hidden="true">
+          <div className="m3-mobile-progress-fill" style={{ width: `${progressPct}%` }} />
         </div>
       </nav>
     );
