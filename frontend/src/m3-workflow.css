@@ -1701,6 +1701,16 @@
   }
 }
 
+@media (min-width: 601px) {
+  .m3-complete-row-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    flex: none;
+  }
+}
+
 @media (max-width: 600px) {
   /* Compact Top Stepper + Active Label */
   .m3-left-rail {
@@ -1809,11 +1819,14 @@
   .m3-complete-row-actions {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
+    flex: 1 1 100%;
   }
 
   .m3-complete-action-btn {
+    width: 100%;
+    min-width: 0;
     min-height: 44px;
     padding: 0 10px;
     font-size: 12.5px;
@@ -1831,7 +1844,7 @@
     margin: 18px -12px -24px;
     flex-direction: row-reverse;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
   }
 
   .m3-complete-primary-btn {
@@ -1846,7 +1859,11 @@
   .m3-complete-done-btn {
     flex: 0 0 auto;
     min-height: 44px;
-    padding: 0 16px;
+    padding: 0 18px;
+    border-radius: 999px;
+    border: 1px solid var(--md-sys-color-outline);
+    background-color: var(--md-sys-color-surface-container-lowest);
+    color: var(--md-sys-color-on-surface);
     justify-content: center;
   }
 }
@@ -1881,14 +1898,6 @@
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-}
-
-.m3-complete-row-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  flex: none;
 }
 
 .m3-complete-action-btn {

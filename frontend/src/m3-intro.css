@@ -1347,16 +1347,26 @@
 
 @media (max-width: 640px) {
   .m3-intro-canvas {
+    min-height: 100dvh;
+    justify-content: center;
+    padding: 24px 16px 32px;
+  }
+
+  .m3-intro-container {
+    gap: 20px;
+  }
+
+  .m3-app .m3-intro-canvas {
     min-height: auto;
     justify-content: flex-start;
     padding: 14px 16px 24px;
   }
 
-  .m3-intro-container {
+  .m3-app .m3-intro-container {
     gap: 14px;
   }
 
-  .m3-intro-header {
+  .m3-app .m3-intro-header {
     margin-bottom: 0;
     gap: 6px;
   }
