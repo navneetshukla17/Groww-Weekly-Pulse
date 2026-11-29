@@ -1148,6 +1148,65 @@
   line-height: 1.5;
 }
 
+.m3-csv-columns-card {
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 14px;
+  background-color: var(--md-sys-color-surface-container-lowest);
+  padding: 12px 14px;
+}
+
+.m3-csv-columns-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--md-sys-color-primary);
+  margin-bottom: 8px;
+}
+
+.m3-csv-columns-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.m3-csv-col-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  font-size: 12px;
+}
+
+.m3-csv-col-chip code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  color: var(--md-sys-color-primary);
+}
+
+.m3-csv-col-chip span {
+  font-size: 11px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.m3-csv-table-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface);
+}
+
+.m3-csv-swipe-hint {
+  display: none;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--md-sys-color-primary);
+}
+
 .m3-source-pill {
   display: inline-flex;
   align-items: center;
@@ -1478,50 +1537,35 @@
     height: 44px;
   }
 
-  /* Stacked cards for CSV sample table on phones */
+  /* Scrollable spreadsheet CSV sample table on phones */
+  .m3-csv-swipe-hint {
+    display: inline-block;
+  }
+
   .m3-sample-table-wrap {
-    border: none;
-    background-color: transparent;
-    overflow-x: visible;
-  }
-
-  .m3-sample-table,
-  .m3-sample-table tbody {
-    display: block;
-    width: 100%;
-  }
-
-  .m3-sample-table thead {
-    display: none;
-  }
-
-  .m3-sample-table tbody {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .m3-sample-table tr {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 10px;
-    padding: 12px 14px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     border: 1px solid var(--md-sys-color-outline-variant);
     border-radius: 14px;
     background-color: var(--md-sys-color-surface-container-lowest);
   }
 
+  .m3-sample-table {
+    width: max-content;
+    min-width: 100%;
+    border-collapse: collapse;
+  }
+
+  .m3-sample-table th,
   .m3-sample-table td {
-    padding: 0;
-    border: none;
+    padding: 8px 10px;
+    white-space: nowrap;
   }
 
   .m3-sample-table td.m3-sample-text {
-    flex-basis: 100%;
-    width: 100%;
-    padding-top: 4px;
-    overflow-wrap: anywhere;
+    white-space: normal;
+    min-width: 210px;
+    overflow-wrap: break-word;
   }
 
   .m3-dialog-footer {

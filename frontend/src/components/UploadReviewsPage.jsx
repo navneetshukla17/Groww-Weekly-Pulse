@@ -320,15 +320,43 @@ export default function UploadReviewsPage({
               </button>
             </div>
 
+            <div className="m3-csv-columns-card">
+              <div className="m3-csv-columns-label">REQUIRED COLUMNS (5)</div>
+              <div className="m3-csv-columns-list">
+                <span className="m3-csv-col-chip">
+                  <code>date</code>
+                  <span>YYYY-MM-DD</span>
+                </span>
+                <span className="m3-csv-col-chip">
+                  <code>source</code>
+                </span>
+                <span className="m3-csv-col-chip">
+                  <code>rating</code>
+                  <span>1–5</span>
+                </span>
+                <span className="m3-csv-col-chip">
+                  <code>author</code>
+                </span>
+                <span className="m3-csv-col-chip">
+                  <code>text</code>
+                </span>
+              </div>
+            </div>
+
+            <div className="m3-csv-table-caption">
+              <span>Sample rows</span>
+              <span className="m3-csv-swipe-hint">Swipe →</span>
+            </div>
+
             <div className="m3-sample-table-wrap">
               <table className="m3-sample-table">
                 <thead>
                   <tr>
-                    <th>Date</th>
-                    <th>Source</th>
-                    <th>Rating</th>
-                    <th>Author</th>
-                    <th>Review Text</th>
+                    <th>date</th>
+                    <th>source</th>
+                    <th>rating</th>
+                    <th>author</th>
+                    <th>text</th>
                   </tr>
                 </thead>
                 <tbody>
