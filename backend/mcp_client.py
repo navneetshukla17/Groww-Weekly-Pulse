@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 from datetime import date, datetime
 from mcp import ClientSession, StdioServerParameters
@@ -12,6 +13,7 @@ def _server_params() -> StdioServerParameters:
         command=sys.executable,
         args=["-m", "backend.mcp_server"],
         cwd=str(BASE_DIR),
+        env=os.environ.copy(),
     )
 
 

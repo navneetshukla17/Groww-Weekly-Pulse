@@ -76,15 +76,12 @@ def _extract_error_text(response: httpx.Response) -> str:
 def _friendly_google_error(exc: Exception, service_name: str) -> str:
     """Translate technical Google API/OAuth exceptions into plain-English user messages."""
     if isinstance(exc, GoogleConfigError):
-        return (
-            f"{service_name} is not connected yet — {exc} "
-            "Run `python scripts/google_oauth_setup.py` to finish setup."
-        )
+        return f"{service_name} is not connected yet ({exc})."
 
     if isinstance(exc, (httpx.TimeoutException, httpx.RequestError)):
         return (
-            f"Could not reach {service_name} due to a network or timeout issue. "
-            "Please check your internet connection and try again."
+            f"Could not reach {service_name} due to a temporary network or timeout issue. "
+            "Please try again in a moment."
         )
 
     if isinstance(exc, httpx.HTTPStatusError):
@@ -94,17 +91,17 @@ def _friendly_google_error(exc: Exception, service_name: str) -> str:
         if status == 401 or "invalid_grant" in detail:
             return (
                 f"Your Google authorization for {service_name} has expired or been revoked. "
-                "Please re-run `python scripts/google_oauth_setup.py` to refresh your token."
+                "Please reconnect Google access and try again."
             )
         if status == 403:
             return (
                 f"Google denied permission for {service_name} (403). "
-                "Please ensure the API is enabled in Google Cloud Console and your account has edit/compose access."
+                "Please ensure the API is enabled and the connected account has edit/compose access."
             )
         if status == 404:
             return (
-                f"The target {service_name} resource was not found (404). "
-                "Please verify your GOOGLE_DOC_ID in .env."
+                f"The target {service_name} document was not found (404). "
+                "Please verify the configured Google Doc ID."
             )
         return f"{service_name} returned an unexpected error (HTTP {status})."
 

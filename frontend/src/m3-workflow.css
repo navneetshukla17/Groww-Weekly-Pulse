@@ -1790,19 +1790,20 @@
 .m3-sync-banner {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  margin: 0 0 14px;
-  padding: 12px 14px;
-  border-radius: 14px;
-  font-size: 13px;
-  line-height: 19px;
-  background-color: var(--md-sys-color-warning-container);
-  color: var(--md-sys-color-on-warning-container);
-  border: 1px solid var(--md-sys-color-warning);
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  line-height: 18px;
+  background-color: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface-variant);
+  border: 1px solid var(--md-sys-color-outline-variant);
 }
 
 .m3-sync-banner .material-symbols-outlined {
-  font-size: 20px;
+  font-size: 18px;
+  color: var(--md-sys-color-warning);
   flex: none;
   margin-top: 1px;
 }
